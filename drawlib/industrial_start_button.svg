@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-labelledby="title desc">
+  <title id="title">Industrial HMI start button</title>
+  <desc id="desc">A metal framed green start button for SCADA and industrial HMI screens.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#59616d" />
+      <stop offset="42%" stop-color="#2b3139" />
+      <stop offset="100%" stop-color="#151a20" />
+    </linearGradient>
+    <linearGradient id="panelEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4ccd6" />
+      <stop offset="45%" stop-color="#49515c" />
+      <stop offset="100%" stop-color="#11161c" />
+    </linearGradient>
+    <radialGradient id="greenFace" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#d7ffe0" />
+      <stop offset="18%" stop-color="#65f08a" />
+      <stop offset="58%" stop-color="#13a93e" />
+      <stop offset="100%" stop-color="#05601f" />
+    </radialGradient>
+    <radialGradient id="led" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f0fff2" />
+      <stop offset="32%" stop-color="#53ff7a" />
+      <stop offset="100%" stop-color="#08772a" />
+    </radialGradient>
+    <filter id="panelShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#05070a" flood-opacity="0.55" />
+    </filter>
+    <filter id="buttonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="396" height="156" rx="24" fill="url(#panelEdge)" />
+  <rect x="22" y="22" width="376" height="136" rx="18" fill="url(#panel)" stroke="#0b0f14" stroke-width="2" filter="url(#panelShadow)" />
+  <rect x="36" y="38" width="348" height="104" rx="14" fill="#10151b" stroke="#68717c" stroke-width="1" />
+  <circle cx="132" cy="90" r="58" fill="#070a0d" stroke="#a8b0b8" stroke-width="2" />
+  <circle cx="132" cy="90" r="50" fill="#202a24" stroke="#050806" stroke-width="4" />
+  <circle cx="132" cy="90" r="43" fill="url(#greenFace)" stroke="#b8ffd0" stroke-width="2" filter="url(#buttonGlow)" />
+  <circle cx="116" cy="72" r="13" fill="#ffffff" opacity="0.32" />
+  <text x="132" y="99" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#f2fff4" opacity="1">START</text>
+  <line x1="223" y1="48" x2="223" y2="132" stroke="#59616b" stroke-width="1" opacity="0.55" />
+  <circle cx="258" cy="67" r="11" fill="url(#led)" stroke="#0d2a15" stroke-width="2" />
+  <text x="276" y="72" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#b9f9c8" opacity="1">READY</text>
+  <text x="258" y="111" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#dce6ef" opacity="1">P-101</text>
+  <text x="258" y="132" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" fill="#91a0af" opacity="1">MOTOR START</text>
+  <rect x="332" y="54" width="28" height="72" rx="4" fill="#1c252e" stroke="#72808c" stroke-width="1" />
+  <line x1="339" y1="66" x2="353" y2="66" stroke="#93a0ad" stroke-width="2" opacity="0.8" />
+  <line x1="339" y1="82" x2="353" y2="82" stroke="#93a0ad" stroke-width="2" opacity="0.8" />
+  <line x1="339" y1="98" x2="353" y2="98" stroke="#93a0ad" stroke-width="2" opacity="0.8" />
+  <line x1="339" y1="114" x2="353" y2="114" stroke="#93a0ad" stroke-width="2" opacity="0.8" />
+  <text x="210" y="162" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#7d8793" opacity="1">INDUSTRIAL HMI CONTROL</text>
+</svg>
